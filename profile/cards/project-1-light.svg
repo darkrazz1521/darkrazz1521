@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="248" viewBox="0 0 630 248" role="img" aria-label="MathVision — Dual-input 60 FPS scientific HMER Web IDE converting handwritten math to LaTeX with PyTorch and KaTeX.">
+  <title>MathVision — Dual-input 60 FPS scientific HMER Web IDE converting handwritten math to LaTeX with PyTorch and KaTeX.</title>
+  <style>
+    
+    @font-face {
+      font-family: 'JetBrains Mono';
+      font-style: normal;
+      font-weight: 400;
+      src: url(data:font/woff2;base64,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) format('woff2');
+    }
+    @font-face {
+      font-family: 'JetBrains Mono';
+      font-style: normal;
+      font-weight: 700;
+      src: url(data:font/woff2;base64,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) format('woff2');
+    }
+    svg {
+      font-family: 'JetBrains Mono', monospace;
+    }
+    text {
+      font-family: 'JetBrains Mono', monospace;
+    }
+    
+    
+  @keyframes popIn {
+    0% { opacity: 0; transform: scale(0.35); }
+    4% { opacity: 1; transform: scale(1); }
+    80% { opacity: 1; transform: scale(1); }
+    86% { opacity: 0; transform: scale(0.35); }
+    100% { opacity: 0; transform: scale(0.35); }
+  }
+  @keyframes fadeSlide {
+    0% { opacity: 0; transform: translateY(8px); }
+    5% { opacity: 1; transform: translateY(0); }
+    80% { opacity: 1; transform: translateY(0); }
+    86% { opacity: 0; transform: translateY(4px); }
+    100% { opacity: 0; transform: translateY(4px); }
+  }
+
+    .pop {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: popIn 12s cubic-bezier(0.2, 0.8, 0.2, 1) infinite both;
+    }
+    .card-body {
+      animation: fadeSlide 12s ease-out infinite both;
+    }
+  
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+      }
+    }
+  </style>
+  <rect x="0.5" y="0.5" width="629" height="247" rx="14" fill="#FBF3EC" stroke="#EAD3CC" stroke-width="1"/>
+  
+    <g class="card-body" style="animation-delay:0.00s">
+      <rect x="32" y="26" width="18" height="18" rx="4" fill="#E1141A"/>
+      <rect x="37" y="31" width="8" height="8" rx="2" fill="#FBF3EC"/>
+      <text x="60" y="41" font-size="18" font-weight="700" fill="#1E0B0C">MathVision</text>
+      <line x1="32" y1="62" x2="598" y2="62" stroke="#EAD3CC" stroke-width="1"/>
+    </g>
+    <rect class="pop" x="534" y="28" width="12" height="12" rx="2.5" fill="#F7C6BF" style="animation-delay:0.00s"/><rect class="pop" x="550" y="28" width="12" height="12" rx="2.5" fill="#F08A80" style="animation-delay:0.08s"/><rect class="pop" x="566" y="28" width="12" height="12" rx="2.5" fill="#E1141A" style="animation-delay:0.16s"/><rect class="pop" x="582" y="28" width="12" height="12" rx="2.5" fill="#9A0B10" style="animation-delay:0.24s"/>
+    <text class="card-body" x="32" y="98" font-size="14" fill="#7A5E5A" style="animation-delay:0.12s">Dual-input 60 FPS scientific HMER Web IDE converting</text><text class="card-body" x="32" y="122" font-size="14" fill="#7A5E5A" style="animation-delay:0.18s">handwritten math to LaTeX with PyTorch and KaTeX.</text>
+    <g class="card-body" style="animation-delay:0.22s">
+      <rect x="32" y="202" width="12" height="12" rx="3" fill="#9A0B10"/>
+      <text x="52" y="212.5" font-size="13" font-weight="700" fill="#1E0B0C">Python</text>
+    </g>
+    
+        <g class="card-body" style="animation-delay:0.25s">
+          <rect x="539" y="196" width="59" height="24" rx="5" fill="#F1E2DD" stroke="#EAD3CC" stroke-width="1"/>
+          <text x="568.5" y="212" text-anchor="middle" font-size="11.5" fill="#1E0B0C">React</text>
+        </g>
+      
+        <g class="card-body" style="animation-delay:0.31s">
+          <rect x="456.4" y="196" width="74.6" height="24" rx="5" fill="#F1E2DD" stroke="#EAD3CC" stroke-width="1"/>
+          <text x="493.7" y="212" text-anchor="middle" font-size="11.5" fill="#1E0B0C">FastAPI</text>
+        </g>
+      
+        <g class="card-body" style="animation-delay:0.37s">
+          <rect x="373.79999999999995" y="196" width="74.6" height="24" rx="5" fill="#F1E2DD" stroke="#EAD3CC" stroke-width="1"/>
+          <text x="411.09999999999997" y="212" text-anchor="middle" font-size="11.5" fill="#1E0B0C">PyTorch</text>
+        </g>
+      
+  
+</svg>

@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="248" viewBox="0 0 630 248" role="img" aria-label="AI Network IDS — Real-time network intrusion detection system with ensemble ML, SHAP explainability, and a React SOC dashboard.">
+  <title>AI Network IDS — Real-time network intrusion detection system with ensemble ML, SHAP explainability, and a React SOC dashboard.</title>
+  <style>
+    
+    @font-face {
+      font-family: 'JetBrains Mono';
+      font-style: normal;
+      font-weight: 400;
+      src: url(data:font/woff2;base64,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) format('woff2');
+    }
+    @font-face {
+      font-family: 'JetBrains Mono';
+      font-style: normal;
+      font-weight: 700;
+      src: url(data:font/woff2;base64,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) format('woff2');
+    }
+    svg {
+      font-family: 'JetBrains Mono', monospace;
+    }
+    text {
+      font-family: 'JetBrains Mono', monospace;
+    }
+    
+    
+  @keyframes popIn {
+    0% { opacity: 0; transform: scale(0.35); }
+    4% { opacity: 1; transform: scale(1); }
+    80% { opacity: 1; transform: scale(1); }
+    86% { opacity: 0; transform: scale(0.35); }
+    100% { opacity: 0; transform: scale(0.35); }
+  }
+  @keyframes fadeSlide {
+    0% { opacity: 0; transform: translateY(8px); }
+    5% { opacity: 1; transform: translateY(0); }
+    80% { opacity: 1; transform: translateY(0); }
+    86% { opacity: 0; transform: translateY(4px); }
+    100% { opacity: 0; transform: translateY(4px); }
+  }
+
+    .pop {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: popIn 12s cubic-bezier(0.2, 0.8, 0.2, 1) infinite both;
+    }
+    .card-body {
+      animation: fadeSlide 12s ease-out infinite both;
+    }
+  
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+      }
+    }
+  </style>
+  <rect x="0.5" y="0.5" width="629" height="247" rx="14" fill="#FBF3EC" stroke="#EAD3CC" stroke-width="1"/>
+  
+    <g class="card-body" style="animation-delay:0.28s">
+      <rect x="32" y="26" width="18" height="18" rx="4" fill="#E1141A"/>
+      <rect x="37" y="31" width="8" height="8" rx="2" fill="#FBF3EC"/>
+      <text x="60" y="41" font-size="18" font-weight="700" fill="#1E0B0C">AI Network IDS</text>
+      <line x1="32" y1="62" x2="598" y2="62" stroke="#EAD3CC" stroke-width="1"/>
+    </g>
+    <rect class="pop" x="534" y="28" width="12" height="12" rx="2.5" fill="#F7C6BF" style="animation-delay:0.30s"/><rect class="pop" x="550" y="28" width="12" height="12" rx="2.5" fill="#F08A80" style="animation-delay:0.38s"/><rect class="pop" x="566" y="28" width="12" height="12" rx="2.5" fill="#E1141A" style="animation-delay:0.46s"/><rect class="pop" x="582" y="28" width="12" height="12" rx="2.5" fill="#9A0B10" style="animation-delay:0.54s"/>
+    <text class="card-body" x="32" y="98" font-size="14" fill="#7A5E5A" style="animation-delay:0.40s">Real-time network intrusion detection system with</text><text class="card-body" x="32" y="122" font-size="14" fill="#7A5E5A" style="animation-delay:0.46s">ensemble ML, SHAP explainability, and a React SOC</text><text class="card-body" x="32" y="146" font-size="14" fill="#7A5E5A" style="animation-delay:0.52s">dashboard.</text>
+    <g class="card-body" style="animation-delay:0.50s">
+      <rect x="32" y="202" width="12" height="12" rx="3" fill="#9A0B10"/>
+      <text x="52" y="212.5" font-size="13" font-weight="700" fill="#1E0B0C">Python</text>
+    </g>
+    
+        <g class="card-body" style="animation-delay:0.53s">
+          <rect x="476.6" y="196" width="121.39999999999999" height="24" rx="5" fill="#F1E2DD" stroke="#EAD3CC" stroke-width="1"/>
+          <text x="537.3000000000001" y="212" text-anchor="middle" font-size="11.5" fill="#1E0B0C">Cybersecurity</text>
+        </g>
+      
+        <g class="card-body" style="animation-delay:0.59s">
+          <rect x="394" y="196" width="74.6" height="24" rx="5" fill="#F1E2DD" stroke="#EAD3CC" stroke-width="1"/>
+          <text x="431.3" y="212" text-anchor="middle" font-size="11.5" fill="#1E0B0C">FastAPI</text>
+        </g>
+      
+        <g class="card-body" style="animation-delay:0.65s">
+          <rect x="311.4" y="196" width="74.6" height="24" rx="5" fill="#F1E2DD" stroke="#EAD3CC" stroke-width="1"/>
+          <text x="348.7" y="212" text-anchor="middle" font-size="11.5" fill="#1E0B0C">XGBoost</text>
+        </g>
+      
+  
+</svg>

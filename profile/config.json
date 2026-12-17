@@ -1,0 +1,115 @@
+{
+  "username": "darkrazz1521",
+  "name": "Raj Kumar",
+  "role": "AI/ML & Full-Stack Engineer building deep learning and NLP systems.",
+  "location": "Punjab, India",
+  "avatar": "profile/avatar.png",
+  "about": [
+    {
+      "message": "building local-first AI systems and full-stack ML apps",
+      "date": "today"
+    },
+    {
+      "message": "exploring LLMs, agentic workflows, and system optimization",
+      "date": "this week"
+    },
+    {
+      "message": "shipped MathVision: 60 FPS HMER Web IDE with PyTorch & React",
+      "date": "last month"
+    },
+    {
+      "message": "started B.Tech CSE and first machine learning pipelines",
+      "date": "2024"
+    }
+  ],
+  "stack": [
+    "Python",
+    "PyTorch",
+    "Scikit-learn",
+    "FastAPI",
+    "React",
+    "TypeScript",
+    "Tailwind CSS",
+    "C++",
+    "Java",
+    "SQL",
+    "Pandas",
+    "OpenCV",
+    "Streamlit",
+    "Hugging Face",
+    "Git",
+    "MySQL"
+  ],
+  "projects": [
+    {
+      "name": "MathVision",
+      "url": "https://github.com/darkrazz1521/mathvision",
+      "description": "Dual-input 60 FPS scientific HMER Web IDE converting handwritten math to LaTeX with PyTorch and KaTeX.",
+      "language": "Python",
+      "tags": ["PyTorch", "FastAPI", "React"]
+    },
+    {
+      "name": "ReviewSense",
+      "url": "https://github.com/darkrazz1521/reviewsense-x",
+      "description": "NLP customer review intelligence platform with sentiment analysis, aspect detection, and grounded RAG Q&A.",
+      "language": "Python",
+      "tags": ["NLP", "RAG", "Streamlit"]
+    },
+    {
+      "name": "AI Network IDS",
+      "url": "https://github.com/darkrazz1521/SentinelNet",
+      "description": "Real-time network intrusion detection system with ensemble ML, SHAP explainability, and a React SOC dashboard.",
+      "language": "Python",
+      "tags": ["XGBoost", "FastAPI", "Cybersecurity"]
+    },
+    {
+      "name": "FlowForge",
+      "url": "https://github.com/darkrazz1521/flowforge",
+      "description": "Distributed workflow and job orchestration platform with NestJS REST API, BullMQ workers, and PostgreSQL.",
+      "language": "TypeScript",
+      "tags": ["NestJS", "BullMQ", "PostgreSQL"]
+    }
+  ],
+  "links": [
+    {
+      "label": "GitHub",
+      "handle": "@darkrazz1521",
+      "url": "https://github.com/darkrazz1521",
+      "icon": "github"
+    },
+    {
+      "label": "LinkedIn",
+      "handle": "rajkumar1521",
+      "url": "https://www.linkedin.com/in/rajkumar1521/",
+      "icon": "linkedin"
+    },
+    {
+      "label": "Email",
+      "handle": "kumarazz1521@gmail.com",
+      "url": "mailto:kumarazz1521@gmail.com",
+      "icon": "email"
+    },
+    {
+      "label": "Kaggle",
+      "handle": "@darkrazz8797",
+      "url": "https://www.kaggle.com/darkrazz8797",
+      "icon": "kaggle"
+    }
+  ],
+  "theme": {
+    "light": {
+      "card": "#FBF3EC",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "secondaryText": "#7A5E5A",
+      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"]
+    },
+    "dark": {
+      "card": "#140A0B",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "secondaryText": "#A98F8B",
+      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"]
+    }
+  }
+}

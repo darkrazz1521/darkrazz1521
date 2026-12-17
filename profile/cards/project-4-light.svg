@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="248" viewBox="0 0 630 248" role="img" aria-label="FlowForge — Distributed workflow and job orchestration platform with NestJS REST API, BullMQ workers, and PostgreSQL.">
+  <title>FlowForge — Distributed workflow and job orchestration platform with NestJS REST API, BullMQ workers, and PostgreSQL.</title>
+  <style>
+    
+    @font-face {
+      font-family: 'JetBrains Mono';
+      font-style: normal;
+      font-weight: 400;
+      src: url(data:font/woff2;base64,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) format('woff2');
+    }
+    @font-face {
+      font-family: 'JetBrains Mono';
+      font-style: normal;
+      font-weight: 700;
+      src: url(data:font/woff2;base64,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) format('woff2');
+    }
+    svg {
+      font-family: 'JetBrains Mono', monospace;
+    }
+    text {
+      font-family: 'JetBrains Mono', monospace;
+    }
+    
+    
+  @keyframes popIn {
+    0% { opacity: 0; transform: scale(0.35); }
+    4% { opacity: 1; transform: scale(1); }
+    80% { opacity: 1; transform: scale(1); }
+    86% { opacity: 0; transform: scale(0.35); }
+    100% { opacity: 0; transform: scale(0.35); }
+  }
+  @keyframes fadeSlide {
+    0% { opacity: 0; transform: translateY(8px); }
+    5% { opacity: 1; transform: translateY(0); }
+    80% { opacity: 1; transform: translateY(0); }
+    86% { opacity: 0; transform: translateY(4px); }
+    100% { opacity: 0; transform: translateY(4px); }
+  }
+
+    .pop {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: popIn 12s cubic-bezier(0.2, 0.8, 0.2, 1) infinite both;
+    }
+    .card-body {
+      animation: fadeSlide 12s ease-out infinite both;
+    }
+  
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+      }
+    }
+  </style>
+  <rect x="0.5" y="0.5" width="629" height="247" rx="14" fill="#FBF3EC" stroke="#EAD3CC" stroke-width="1"/>
+  
+    <g class="card-body" style="animation-delay:0.42s">
+      <rect x="32" y="26" width="18" height="18" rx="4" fill="#E1141A"/>
+      <rect x="37" y="31" width="8" height="8" rx="2" fill="#FBF3EC"/>
+      <text x="60" y="41" font-size="18" font-weight="700" fill="#1E0B0C">FlowForge</text>
+      <line x1="32" y1="62" x2="598" y2="62" stroke="#EAD3CC" stroke-width="1"/>
+    </g>
+    <rect class="pop" x="534" y="28" width="12" height="12" rx="2.5" fill="#F7C6BF" style="animation-delay:0.45s"/><rect class="pop" x="550" y="28" width="12" height="12" rx="2.5" fill="#F08A80" style="animation-delay:0.53s"/><rect class="pop" x="566" y="28" width="12" height="12" rx="2.5" fill="#E1141A" style="animation-delay:0.61s"/><rect class="pop" x="582" y="28" width="12" height="12" rx="2.5" fill="#9A0B10" style="animation-delay:0.69s"/>
+    <text class="card-body" x="32" y="98" font-size="14" fill="#7A5E5A" style="animation-delay:0.54s">Distributed workflow and job orchestration platform</text><text class="card-body" x="32" y="122" font-size="14" fill="#7A5E5A" style="animation-delay:0.60s">with NestJS REST API, BullMQ workers, and</text><text class="card-body" x="32" y="146" font-size="14" fill="#7A5E5A" style="animation-delay:0.66s">PostgreSQL.</text>
+    <g class="card-body" style="animation-delay:0.64s">
+      <rect x="32" y="202" width="12" height="12" rx="3" fill="#9A0B10"/>
+      <text x="52" y="212.5" font-size="13" font-weight="700" fill="#1E0B0C">TypeScript</text>
+    </g>
+    
+        <g class="card-body" style="animation-delay:0.67s">
+          <rect x="500" y="196" width="98" height="24" rx="5" fill="#F1E2DD" stroke="#EAD3CC" stroke-width="1"/>
+          <text x="549" y="212" text-anchor="middle" font-size="11.5" fill="#1E0B0C">PostgreSQL</text>
+        </g>
+      
+        <g class="card-body" style="animation-delay:0.73s">
+          <rect x="425.2" y="196" width="66.8" height="24" rx="5" fill="#F1E2DD" stroke="#EAD3CC" stroke-width="1"/>
+          <text x="458.59999999999997" y="212" text-anchor="middle" font-size="11.5" fill="#1E0B0C">BullMQ</text>
+        </g>
+      
+        <g class="card-body" style="animation-delay:0.79s">
+          <rect x="350.4" y="196" width="66.8" height="24" rx="5" fill="#F1E2DD" stroke="#EAD3CC" stroke-width="1"/>
+          <text x="383.79999999999995" y="212" text-anchor="middle" font-size="11.5" fill="#1E0B0C">NestJS</text>
+        </g>
+      
+  
+</svg>

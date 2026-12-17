@@ -1,0 +1,78 @@
+import * as simpleIcons from 'simple-icons';
+
+const SIMPLE_ICON_MAP = {
+  python: 'siPython',
+  pytorch: 'siPytorch',
+  'scikit-learn': 'siScikitlearn',
+  scikitlearn: 'siScikitlearn',
+  fastapi: 'siFastapi',
+  react: 'siReact',
+  typescript: 'siTypescript',
+  'tailwind css': 'siTailwindcss',
+  tailwindcss: 'siTailwindcss',
+  'c++': 'siCplusplus',
+  cplusplus: 'siCplusplus',
+  pandas: 'siPandas',
+  opencv: 'siOpencv',
+  streamlit: 'siStreamlit',
+  'hugging face': 'siHuggingface',
+  huggingface: 'siHuggingface',
+  git: 'siGit',
+  mysql: 'siMysql',
+  github: 'siGithub',
+  kaggle: 'siKaggle',
+  javascript: 'siJavascript',
+  nodejs: 'siNodedotjs',
+  'node.js': 'siNodedotjs',
+  docker: 'siDocker',
+  postgresql: 'siPostgresql',
+  linux: 'siLinux',
+  rust: 'siRust',
+  go: 'siGo',
+};
+
+const LINE_ICONS = {
+  java: `
+    <path d="M7 10h9v5a4.5 4.5 0 0 1-9 0v-5z" fill="none" stroke="COLOR" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M16 11h1.8a2.2 2.2 0 0 1 0 4.4H16" fill="none" stroke="COLOR" stroke-width="1.8" stroke-linecap="round"/>
+    <path d="M5.5 20.5h12" fill="none" stroke="COLOR" stroke-width="1.8" stroke-linecap="round"/>
+    <path d="M9.5 6.8c0-1.1 1-1.6 1-2.8M13.5 6.8c0-1.1 1-1.6 1-2.8" fill="none" stroke="COLOR" stroke-width="1.6" stroke-linecap="round"/>
+  `,
+  sql: `
+    <ellipse cx="12" cy="6.5" rx="6.5" ry="2.6" fill="none" stroke="COLOR" stroke-width="1.8"/>
+    <path d="M5.5 6.5v5c0 1.44 2.91 2.6 6.5 2.6s6.5-1.16 6.5-2.6v-5" fill="none" stroke="COLOR" stroke-width="1.8"/>
+    <path d="M5.5 11.5v5.2c0 1.44 2.91 2.6 6.5 2.6s6.5-1.16 6.5-2.6v-5.2" fill="none" stroke="COLOR" stroke-width="1.8"/>
+  `,
+  linkedin: `
+    <rect x="3.5" y="3.5" width="17" height="17" rx="3.2" fill="none" stroke="COLOR" stroke-width="1.8"/>
+    <line x1="8" y1="10.5" x2="8" y2="16.2" stroke="COLOR" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="8" cy="7.6" r="1.1" fill="COLOR"/>
+    <path d="M11.6 16.2v-5.7m0 2c0-1.4 1.1-2.2 2.4-2.2 1.3 0 2.2.8 2.2 2.3v3.6" fill="none" stroke="COLOR" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+  `,
+  email: `
+    <rect x="3.2" y="5.2" width="17.6" height="13.6" rx="2.4" fill="none" stroke="COLOR" stroke-width="1.8"/>
+    <path d="M4.2 6.5l7.8 6.1 7.8-6.1" fill="none" stroke="COLOR" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  `,
+  default: `
+    <rect x="4" y="4" width="16" height="16" rx="3" fill="none" stroke="COLOR" stroke-width="1.8"/>
+    <path d="M10 9.5L7.5 12 10 14.5M14 9.5l2.5 2.5-2.5 2.5" fill="none" stroke="COLOR" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  `,
+};
+
+/**
+ * Render an icon scaled into a square bounding box (x, y, size) with fill/stroke `color`.
+ */
+export function renderIcon(name, x, y, size, color) {
+  const key = name.trim().toLowerCase();
+  const siSlug = SIMPLE_ICON_MAP[key];
+  const scale = size / 24;
+
+  if (siSlug && simpleIcons[siSlug]) {
+    const icon = simpleIcons[siSlug];
+    return `<g transform="translate(${x}, ${y}) scale(${scale.toFixed(4)})"><path d="${icon.path}" fill="${color}"/></g>`;
+  }
+
+  const lineTemplate = LINE_ICONS[key] || LINE_ICONS.default;
+  const inner = lineTemplate.replaceAll('COLOR', color);
+  return `<g transform="translate(${x}, ${y}) scale(${scale.toFixed(4)})">${inner}</g>`;
+}
