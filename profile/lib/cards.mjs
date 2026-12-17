@@ -29,7 +29,7 @@ export async function renderHeaderCard(config, palette, mode, avatarGrid) {
   const textSamples = [config.name, config.role, config.location, `@${config.username}`];
 
   // Left: 40x40 portrait grid in 360x360 box
-  const gridOriginX = 36;
+  const gridOriginX = 18;
   const gridOriginY = 30;
   const cellPitch = 9;
   const sqSize = 7.4;
@@ -43,7 +43,7 @@ export async function renderHeaderCard(config, palette, mode, avatarGrid) {
       let opacityAttr = '';
       if (cell.shade === -1) {
         fill = palette.squares[0];
-        opacityAttr = ' opacity="0.55"';
+        opacityAttr = mode === 'dark' ? ' opacity="0.42"' : ' opacity="0.5"';
       } else {
         const shadeIdx = mode === 'light' ? 6 - cell.shade : cell.shade;
         fill = palette.portraitShades[shadeIdx];
@@ -54,10 +54,10 @@ export async function renderHeaderCard(config, palette, mode, avatarGrid) {
 
   // Right: 5x7 pixel font on random contribution graph -> lights up left-to-right -> soft light sweep
   const { grid: nameGrid, cols, rows } = buildPixelTextGrid(config.name, 53, 11);
-  const rightX = 432;
+  const rightX = 406;
   const nameTopY = 52;
-  const maxGridW = 812;
-  const pitch = Math.min(15, maxGridW / cols);
+  const maxGridW = 856;
+  const pitch = Math.min(15.5, maxGridW / cols);
   const nSqSize = (pitch * 0.83).toFixed(2);
   const rng = seededRandom(`header-grid-${config.username}`);
 
@@ -183,7 +183,7 @@ export async function renderAboutCard(config, palette) {
   const startY = 92;
   const width = 1280;
   const height = Math.max(250, startY + commits.length * rowHeight + 28);
-  const railX = 54;
+  const railX = 36;
   const lineLen = Math.max(10, (commits.length - 1) * rowHeight);
 
   const textSamples = ['git log --graph --oneline', 'main', '(HEAD -> main)'];
@@ -193,13 +193,13 @@ export async function renderAboutCard(config, palette) {
 
   const headerBar = `
     <g>
-      <rect x="36" y="28" width="14" height="14" rx="3" fill="${palette.squares[3]}"/>
-      <rect x="54" y="28" width="14" height="14" rx="3" fill="${palette.squares[2]}"/>
-      <text x="80" y="40" font-size="14" font-weight="700" fill="${palette.text}">git log --graph --oneline</text>
-      <rect x="1172" y="23" width="72" height="24" rx="5" fill="${palette.badgeBg}" stroke="${palette.border}" stroke-width="1"/>
-      <rect x="1183" y="31" width="8" height="8" rx="2" fill="${palette.squares[3]}"/>
-      <text x="1197" y="39" font-size="12.5" font-weight="700" fill="${palette.text}">main</text>
-      <line x1="36" y1="60" x2="1244" y2="60" stroke="${palette.border}" stroke-width="1"/>
+      <rect x="18" y="28" width="14" height="14" rx="3" fill="${palette.squares[3]}"/>
+      <rect x="36" y="28" width="14" height="14" rx="3" fill="${palette.squares[2]}"/>
+      <text x="62" y="40" font-size="14" font-weight="700" fill="${palette.text}">git log --graph --oneline</text>
+      <rect x="1190" y="23" width="72" height="24" rx="5" fill="${palette.badgeBg}" stroke="${palette.border}" stroke-width="1"/>
+      <rect x="1201" y="31" width="8" height="8" rx="2" fill="${palette.squares[3]}"/>
+      <text x="1215" y="39" font-size="12.5" font-weight="700" fill="${palette.text}">main</text>
+      <line x1="18" y1="60" x2="1262" y2="60" stroke="${palette.border}" stroke-width="1"/>
     </g>
   `;
 
@@ -215,20 +215,20 @@ export async function renderAboutCard(config, palette) {
       const isHead = idx === 0;
       const nodeColor = isHead ? palette.squares[4] : palette.squares[3];
       const headBadge = isHead
-        ? `<rect x="166" y="${y - 11}" width="122" height="22" rx="4" fill="${palette.badgeBg}" stroke="${palette.squares[3]}" stroke-width="1"/>
-           <text x="174" y="${y + 4}" font-size="12" font-weight="700" fill="${palette.highlight}">(HEAD -&gt; main)</text>`
+        ? `<rect x="148" y="${y - 11}" width="122" height="22" rx="4" fill="${palette.badgeBg}" stroke="${palette.squares[3]}" stroke-width="1"/>
+           <text x="156" y="${y + 4}" font-size="12" font-weight="700" fill="${palette.highlight}">(HEAD -&gt; main)</text>`
         : '';
-      const msgX = isHead ? 302 : 166;
+      const msgX = isHead ? 284 : 148;
 
       return `
         <g class="commit-row" style="animation-delay:${delay}s">
           ${isHead ? `<rect x="${railX - 10}" y="${y - 10}" width="20" height="20" rx="4" fill="${palette.badgeBg}" stroke="${palette.squares[3]}" stroke-width="1.5"/>` : ''}
           <rect x="${railX - 6}" y="${y - 6}" width="12" height="12" rx="2.5" fill="${nodeColor}"/>
-          <line x1="${railX + 12}" y1="${y}" x2="86" y2="${y}" stroke="${palette.border}" stroke-width="1.5"/>
-          <text x="96" y="${y + 5}" font-size="14" font-weight="700" fill="${palette.highlight}">${hash}</text>
+          <line x1="${railX + 12}" y1="${y}" x2="68" y2="${y}" stroke="${palette.border}" stroke-width="1.5"/>
+          <text x="78" y="${y + 5}" font-size="14" font-weight="700" fill="${palette.highlight}">${hash}</text>
           ${headBadge}
           <text x="${msgX}" y="${y + 5}" font-size="15" font-weight="400" fill="${palette.text}">${escXml(c.message)}</text>
-          <text x="1240" y="${y + 5}" text-anchor="end" font-size="13.5" fill="${palette.secondaryText}">${escXml(c.date)}</text>
+          <text x="1260" y="${y + 5}" text-anchor="end" font-size="13.5" fill="${palette.secondaryText}">${escXml(c.date)}</text>
         </g>
       `;
     })
@@ -273,13 +273,13 @@ export async function renderStackCard(config, palette) {
   const stack = config.stack || [];
   const cols = 8;
   const rows = Math.max(1, Math.ceil(stack.length / cols));
-  const tileSize = 134;
+  const tileSize = 142;
   const gap = 15;
   const totalW = cols * tileSize + (cols - 1) * gap;
   const startX = Math.round((1280 - totalW) / 2);
-  const startY = 76;
+  const startY = 74;
   const width = 1280;
-  const height = startY + rows * tileSize + (rows - 1) * gap + 32;
+  const height = startY + rows * tileSize + (rows - 1) * gap + 24;
 
   const textSamples = ['Tech Stack', `${stack.length} tools`, ...stack];
 
@@ -594,16 +594,16 @@ export async function renderStreakCard(ghData, palette) {
 
   const header = `
     <g>
-      <rect x="36" y="26" width="14" height="14" rx="3" fill="${palette.squares[3]}"/>
-      <text x="60" y="38" font-size="16" font-weight="700" fill="${palette.text}">Contribution Streak</text>
-      ${ghData.isSample ? renderSampleBadge(1244, 22, palette) : ''}
+      <rect x="18" y="26" width="14" height="14" rx="3" fill="${palette.squares[3]}"/>
+      <text x="42" y="38" font-size="16" font-weight="700" fill="${palette.text}">Contribution Streak</text>
+      ${ghData.isSample ? renderSampleBadge(1262, 22, palette) : ''}
     </g>
   `;
 
-  const gridX = 36;
+  const gridX = 18;
   const gridY = 82;
-  const sqSize = 12;
-  const pitch = 14.4;
+  const sqSize = 12.4;
+  const pitch = 14.8;
 
   // Month labels
   let lastMonth = -1;
@@ -652,20 +652,20 @@ export async function renderStreakCard(ghData, palette) {
   const legendRow = `
     <g>
       <text x="${gridX}" y="${graphFooterY}" font-size="11.5" fill="${palette.secondaryText}">Longest streak highlighted sequentially</text>
-      <text x="${gridX + 615}" y="${graphFooterY}" font-size="11" fill="${palette.secondaryText}">Less</text>
+      <text x="${gridX + 634}" y="${graphFooterY}" font-size="11" fill="${palette.secondaryText}">Less</text>
       ${palette.squares
         .map(
           (col, i) =>
-            `<rect x="${gridX + 650 + i * 15}" y="${graphFooterY - 10}" width="11" height="11" rx="2.2" fill="${col}"/>`
+            `<rect x="${gridX + 668 + i * 15}" y="${graphFooterY - 10}" width="11" height="11" rx="2.2" fill="${col}"/>`
         )
         .join('')}
-      <text x="${gridX + 730}" y="${graphFooterY}" font-size="11" fill="${palette.secondaryText}">More</text>
+      <text x="${gridX + 748}" y="${graphFooterY}" font-size="11" fill="${palette.secondaryText}">More</text>
     </g>
   `;
 
   // Right side stat panels
-  const panelX = 834;
-  const panelW = 410;
+  const panelX = 824;
+  const panelW = 438;
   const statPanels = [
     {
       title: 'Total Contributions',
@@ -753,14 +753,14 @@ export async function renderProjectsHeadingCard(config, palette) {
   const squares = [1, 2, 3, 4]
     .map(
       (lvl, idx) =>
-        `<rect class="pop" x="${36 + idx * 14}" y="30" width="11" height="11" rx="2.5" fill="${palette.squares[lvl]}" style="animation-delay:${(idx * 0.1).toFixed(2)}s"/>`
+        `<rect class="pop" x="${18 + idx * 14}" y="30" width="11" height="11" rx="2.5" fill="${palette.squares[lvl]}" style="animation-delay:${(idx * 0.1).toFixed(2)}s"/>`
     )
     .join('');
 
   const body = `
     ${squares}
-    <text class="meta" x="104" y="42" font-size="18" font-weight="700" fill="${palette.text}">Projects</text>
-    <text class="meta" x="1244" y="42" text-anchor="end" font-size="13" fill="${palette.secondaryText}">${count} repositories</text>
+    <text class="meta" x="86" y="42" font-size="18" font-weight="700" fill="${palette.text}">Projects</text>
+    <text class="meta" x="1262" y="42" text-anchor="end" font-size="13" fill="${palette.secondaryText}">${count} repositories</text>
   `;
 
   const css = `
@@ -919,8 +919,8 @@ export async function renderFooterCard(config, palette) {
   const doneText = 'Everything up-to-date';
   const textSamples = [cmdText, doneText];
 
-  const barCount = 30;
-  const barX = 350;
+  const barCount = 31;
+  const barX = 332;
   const barY = 47;
   const sqSize = 14;
   const pitch = 19;
@@ -937,14 +937,14 @@ export async function renderFooterCard(config, palette) {
 
   const body = `
     <g class="cmd-in">
-      <rect x="36" y="47" width="12" height="12" rx="2.5" fill="${palette.squares[3]}"/>
-      <text x="58" y="59" font-size="15.5" font-weight="700" fill="${palette.text}">${escXml(cmdText)}</text>
+      <rect x="18" y="47" width="12" height="12" rx="2.5" fill="${palette.squares[3]}"/>
+      <text x="40" y="59" font-size="15.5" font-weight="700" fill="${palette.text}">${escXml(cmdText)}</text>
     </g>
     ${barSquares}
     <g class="done-in">
-      <rect x="954" y="40" width="288" height="28" rx="6" fill="${palette.badgeBg}" stroke="${palette.squares[3]}" stroke-width="1"/>
-      <rect x="966" y="49" width="10" height="10" rx="2" fill="${palette.squares[4]}"/>
-      <text x="984" y="59" font-size="14" font-weight="700" fill="${palette.highlight}">${escXml(doneText)}</text>
+      <rect x="974" y="40" width="288" height="28" rx="6" fill="${palette.badgeBg}" stroke="${palette.squares[3]}" stroke-width="1"/>
+      <rect x="986" y="49" width="10" height="10" rx="2" fill="${palette.squares[4]}"/>
+      <text x="1004" y="59" font-size="14" font-weight="700" fill="${palette.highlight}">${escXml(doneText)}</text>
     </g>
   `;
 

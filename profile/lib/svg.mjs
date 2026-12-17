@@ -97,7 +97,7 @@ export async function buildSvg({
       }
     }
   </style>
-  <rect x="0.5" y="0.5" width="${width - 1}" height="${height - 1}" rx="14" fill="${palette.card}" stroke="${palette.border}" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="${width - 1}" height="${height - 1}" rx="12" fill="${palette.card}" fill-opacity="${palette.cardFillOpacity ?? 1}" stroke="${palette.border}" stroke-opacity="${palette.borderOpacity ?? 1}" stroke-width="1"/>
   ${body}
 </svg>
 `;

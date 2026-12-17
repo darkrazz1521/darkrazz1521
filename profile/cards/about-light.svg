@@ -51,57 +51,57 @@
       }
     }
   </style>
-  <rect x="0.5" y="0.5" width="1279" height="327" rx="14" fill="#FBF3EC" stroke="#EAD3CC" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="1279" height="327" rx="12" fill="#FBF3EC" fill-opacity="0.65" stroke="#EAD3CC" stroke-opacity="0.48" stroke-width="1"/>
   
     <g>
-      <rect x="36" y="28" width="14" height="14" rx="3" fill="#E1141A"/>
-      <rect x="54" y="28" width="14" height="14" rx="3" fill="#F08A80"/>
-      <text x="80" y="40" font-size="14" font-weight="700" fill="#1E0B0C">git log --graph --oneline</text>
-      <rect x="1172" y="23" width="72" height="24" rx="5" fill="#F1E2DD" stroke="#EAD3CC" stroke-width="1"/>
-      <rect x="1183" y="31" width="8" height="8" rx="2" fill="#E1141A"/>
-      <text x="1197" y="39" font-size="12.5" font-weight="700" fill="#1E0B0C">main</text>
-      <line x1="36" y1="60" x2="1244" y2="60" stroke="#EAD3CC" stroke-width="1"/>
+      <rect x="18" y="28" width="14" height="14" rx="3" fill="#E1141A"/>
+      <rect x="36" y="28" width="14" height="14" rx="3" fill="#F08A80"/>
+      <text x="62" y="40" font-size="14" font-weight="700" fill="#1E0B0C">git log --graph --oneline</text>
+      <rect x="1190" y="23" width="72" height="24" rx="5" fill="#F1E2DD" stroke="#EAD3CC" stroke-width="1"/>
+      <rect x="1201" y="31" width="8" height="8" rx="2" fill="#E1141A"/>
+      <text x="1215" y="39" font-size="12.5" font-weight="700" fill="#1E0B0C">main</text>
+      <line x1="18" y1="60" x2="1262" y2="60" stroke="#EAD3CC" stroke-width="1"/>
     </g>
-  <line class="branch-line" x1="54" y1="92" x2="54" y2="248" stroke="#F08A80" stroke-width="3" stroke-linecap="square" stroke-dasharray="156"/>
+  <line class="branch-line" x1="36" y1="92" x2="36" y2="248" stroke="#F08A80" stroke-width="3" stroke-linecap="square" stroke-dasharray="156"/>
         <g class="commit-row" style="animation-delay:0.00s">
-          <rect x="44" y="82" width="20" height="20" rx="4" fill="#F1E2DD" stroke="#E1141A" stroke-width="1.5"/>
-          <rect x="48" y="86" width="12" height="12" rx="2.5" fill="#9A0B10"/>
-          <line x1="66" y1="92" x2="86" y2="92" stroke="#EAD3CC" stroke-width="1.5"/>
-          <text x="96" y="97" font-size="14" font-weight="700" fill="#9A0B10">46e9f41</text>
-          <rect x="166" y="81" width="122" height="22" rx="4" fill="#F1E2DD" stroke="#E1141A" stroke-width="1"/>
-           <text x="174" y="96" font-size="12" font-weight="700" fill="#9A0B10">(HEAD -&gt; main)</text>
-          <text x="302" y="97" font-size="15" font-weight="400" fill="#1E0B0C">building local-first AI systems and full-stack ML apps</text>
-          <text x="1240" y="97" text-anchor="end" font-size="13.5" fill="#7A5E5A">today</text>
+          <rect x="26" y="82" width="20" height="20" rx="4" fill="#F1E2DD" stroke="#E1141A" stroke-width="1.5"/>
+          <rect x="30" y="86" width="12" height="12" rx="2.5" fill="#9A0B10"/>
+          <line x1="48" y1="92" x2="68" y2="92" stroke="#EAD3CC" stroke-width="1.5"/>
+          <text x="78" y="97" font-size="14" font-weight="700" fill="#9A0B10">46e9f41</text>
+          <rect x="148" y="81" width="122" height="22" rx="4" fill="#F1E2DD" stroke="#E1141A" stroke-width="1"/>
+           <text x="156" y="96" font-size="12" font-weight="700" fill="#9A0B10">(HEAD -&gt; main)</text>
+          <text x="284" y="97" font-size="15" font-weight="400" fill="#1E0B0C">building local-first AI systems and full-stack ML apps</text>
+          <text x="1260" y="97" text-anchor="end" font-size="13.5" fill="#7A5E5A">today</text>
         </g>
       
         <g class="commit-row" style="animation-delay:0.30s">
           
-          <rect x="48" y="138" width="12" height="12" rx="2.5" fill="#E1141A"/>
-          <line x1="66" y1="144" x2="86" y2="144" stroke="#EAD3CC" stroke-width="1.5"/>
-          <text x="96" y="149" font-size="14" font-weight="700" fill="#9A0B10">15006da</text>
+          <rect x="30" y="138" width="12" height="12" rx="2.5" fill="#E1141A"/>
+          <line x1="48" y1="144" x2="68" y2="144" stroke="#EAD3CC" stroke-width="1.5"/>
+          <text x="78" y="149" font-size="14" font-weight="700" fill="#9A0B10">15006da</text>
           
-          <text x="166" y="149" font-size="15" font-weight="400" fill="#1E0B0C">exploring LLMs, agentic workflows, and system optimization</text>
-          <text x="1240" y="149" text-anchor="end" font-size="13.5" fill="#7A5E5A">this week</text>
+          <text x="148" y="149" font-size="15" font-weight="400" fill="#1E0B0C">exploring LLMs, agentic workflows, and system optimization</text>
+          <text x="1260" y="149" text-anchor="end" font-size="13.5" fill="#7A5E5A">this week</text>
         </g>
       
         <g class="commit-row" style="animation-delay:0.60s">
           
-          <rect x="48" y="190" width="12" height="12" rx="2.5" fill="#E1141A"/>
-          <line x1="66" y1="196" x2="86" y2="196" stroke="#EAD3CC" stroke-width="1.5"/>
-          <text x="96" y="201" font-size="14" font-weight="700" fill="#9A0B10">2ff144c</text>
+          <rect x="30" y="190" width="12" height="12" rx="2.5" fill="#E1141A"/>
+          <line x1="48" y1="196" x2="68" y2="196" stroke="#EAD3CC" stroke-width="1.5"/>
+          <text x="78" y="201" font-size="14" font-weight="700" fill="#9A0B10">2ff144c</text>
           
-          <text x="166" y="201" font-size="15" font-weight="400" fill="#1E0B0C">shipped MathVision: 60 FPS HMER Web IDE with PyTorch &amp; React</text>
-          <text x="1240" y="201" text-anchor="end" font-size="13.5" fill="#7A5E5A">last month</text>
+          <text x="148" y="201" font-size="15" font-weight="400" fill="#1E0B0C">shipped MathVision: 60 FPS HMER Web IDE with PyTorch &amp; React</text>
+          <text x="1260" y="201" text-anchor="end" font-size="13.5" fill="#7A5E5A">last month</text>
         </g>
       
         <g class="commit-row" style="animation-delay:0.90s">
           
-          <rect x="48" y="242" width="12" height="12" rx="2.5" fill="#E1141A"/>
-          <line x1="66" y1="248" x2="86" y2="248" stroke="#EAD3CC" stroke-width="1.5"/>
-          <text x="96" y="253" font-size="14" font-weight="700" fill="#9A0B10">ba2aabe</text>
+          <rect x="30" y="242" width="12" height="12" rx="2.5" fill="#E1141A"/>
+          <line x1="48" y1="248" x2="68" y2="248" stroke="#EAD3CC" stroke-width="1.5"/>
+          <text x="78" y="253" font-size="14" font-weight="700" fill="#9A0B10">ba2aabe</text>
           
-          <text x="166" y="253" font-size="15" font-weight="400" fill="#1E0B0C">started B.Tech CSE and first machine learning pipelines</text>
-          <text x="1240" y="253" text-anchor="end" font-size="13.5" fill="#7A5E5A">2024</text>
+          <text x="148" y="253" font-size="15" font-weight="400" fill="#1E0B0C">started B.Tech CSE and first machine learning pipelines</text>
+          <text x="1260" y="253" text-anchor="end" font-size="13.5" fill="#7A5E5A">2024</text>
         </g>
       
 </svg>

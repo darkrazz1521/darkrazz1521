@@ -54,7 +54,7 @@
       }
     }
   </style>
-  <rect x="0.5" y="0.5" width="629" height="247" rx="14" fill="#FBF3EC" stroke="#EAD3CC" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="629" height="247" rx="12" fill="#FBF3EC" fill-opacity="0.65" stroke="#EAD3CC" stroke-opacity="0.48" stroke-width="1"/>
   
     <g class="card-body" style="animation-delay:0.28s">
       <rect x="32" y="26" width="18" height="18" rx="4" fill="#E1141A"/>
