@@ -9,23 +9,41 @@ const configPath = path.join(__dirname, 'config.json');
 const PORT = Number(process.env.PORT || 4173);
 
 function renderPreviewHtml(config) {
+  const portfolioLinks = config.portfolioLinks || [];
   const projects = config.projects || [];
+  const liveProjects = projects.filter((p) => p.liveUrl);
   const links = config.links || [];
+  const website = config.website || 'https://darkrazz1521.vercel.app';
 
   const renderStackForMode = (mode) => {
+    const portfolioButtons = portfolioLinks
+      .map(
+        (item, idx) =>
+          `<a href="${item.url}" target="_blank" rel="noreferrer"><img src="/profile/cards/portfolio-${idx + 1}-${mode}.svg" alt="${item.label}" width="19%"></a>`
+      )
+      .join('\n');
+
     const projectRows = [];
     for (let i = 0; i < projects.length; i += 2) {
       const pair = projects.slice(i, i + 2).map((p, j) => {
         const idx = i + j + 1;
         return `<a href="${p.url}" target="_blank" rel="noreferrer"><img src="/profile/cards/project-${idx}-${mode}.svg" alt="${p.name}" width="49%"></a>`;
       });
-      projectRows.push(`<p class="pair">${pair.join('\n')}</p>`);
+      const rowClass = pair.length === 1 ? 'pair single' : 'pair';
+      projectRows.push(`<p class="${rowClass}">${pair.join('\n')}</p>`);
     }
+
+    const liveButtons = liveProjects
+      .map(
+        (p, idx) =>
+          `<a href="${p.liveUrl}" target="_blank" rel="noreferrer"><img src="/profile/cards/live-${idx + 1}-${mode}.svg" alt="${p.name} Live" width="24%"></a>`
+      )
+      .join('\n');
 
     const linkButtons = links
       .map((l) => {
         const slug = l.label.toLowerCase().replace(/[^a-z0-9]+/g, '-');
-        return `<a href="${l.url}" target="_blank" rel="noreferrer"><img src="/profile/cards/link-${slug}-${mode}.svg" alt="${l.label}" width="23%"></a>`;
+        return `<a href="${l.url}" target="_blank" rel="noreferrer"><img src="/profile/cards/link-${slug}-${mode}.svg" alt="${l.label}" width="19%"></a>`;
       })
       .join('\n');
 
@@ -34,6 +52,8 @@ function renderPreviewHtml(config) {
         <div class="mode-badge">${mode.toUpperCase()} MODE — GitHub README width (896px)</div>
         <div class="stack">
           <img src="/profile/cards/header-${mode}.svg" alt="${config.name}" width="100%">
+          <a class="full-link" href="${website}" target="_blank" rel="noreferrer"><img src="/profile/cards/portfolio-heading-${mode}.svg" alt="Portfolio" width="100%"></a>
+          <p class="row-5">${portfolioButtons}</p>
           <img src="/profile/cards/about-${mode}.svg" alt="About" width="100%">
           <img src="/profile/cards/stack-${mode}.svg" alt="Stack" width="100%">
           <p class="pair">
@@ -43,7 +63,8 @@ function renderPreviewHtml(config) {
           <img src="/profile/cards/streak-${mode}.svg" alt="Streak" width="100%">
           <img src="/profile/cards/projects-heading-${mode}.svg" alt="Projects" width="100%">
           ${projectRows.join('\n')}
-          <p class="links">${linkButtons}</p>
+          <p class="row-4">${liveButtons}</p>
+          <p class="row-5">${linkButtons}</p>
           <img src="/profile/cards/footer-${mode}.svg" alt="Footer" width="100%">
         </div>
       </div>
@@ -129,20 +150,23 @@ function renderPreviewHtml(config) {
       gap: 10px;
       align-items: center;
     }
-    .stack > img { display: block; height: auto; }
-    .pair, .links {
+    .stack > img, .full-link { display: block; width: 100%; height: auto; }
+    .pair, .row-4, .row-5 {
       margin: 0;
       width: 100%;
       display: flex;
       justify-content: space-between;
       align-items: center;
-      gap: 1.5%;
+      gap: 1.2%;
     }
+    .pair.single { justify-content: center; }
     .pair img { width: 49%; height: auto; display: block; }
     .pair a { width: 49%; display: block; }
     .pair a img { width: 100%; }
-    .links a { width: 23.5%; display: block; }
-    .links a img { width: 100%; height: auto; display: block; }
+    .row-4 a { width: 24%; display: block; }
+    .row-4 a img { width: 100%; height: auto; display: block; }
+    .row-5 a { width: 19.2%; display: block; }
+    .row-5 a img { width: 100%; height: auto; display: block; }
     .hidden { display: none !important; }
   </style>
 </head>

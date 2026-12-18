@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="248" viewBox="0 0 630 248" role="img" aria-label="PhantomSwarm — Autonomous bug bounty OSINT and surface intelligence mission control with 16 async agents and FastAPI.">
+  <title>PhantomSwarm — Autonomous bug bounty OSINT and surface intelligence mission control with 16 async agents and FastAPI.</title>
+  <style>
+    
+    @font-face {
+      font-family: 'JetBrains Mono';
+      font-style: normal;
+      font-weight: 400;
+      src: url(data:font/woff2;base64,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) format('woff2');
+    }
+    @font-face {
+      font-family: 'JetBrains Mono';
+      font-style: normal;
+      font-weight: 700;
+      src: url(data:font/woff2;base64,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) format('woff2');
+    }
+    svg {
+      font-family: 'JetBrains Mono', monospace;
+    }
+    text {
+      font-family: 'JetBrains Mono', monospace;
+    }
+    
+    
+  @keyframes popIn {
+    0% { opacity: 0; transform: scale(0.35); }
+    4% { opacity: 1; transform: scale(1); }
+    80% { opacity: 1; transform: scale(1); }
+    86% { opacity: 0; transform: scale(0.35); }
+    100% { opacity: 0; transform: scale(0.35); }
+  }
+  @keyframes fadeSlide {
+    0% { opacity: 0; transform: translateY(8px); }
+    5% { opacity: 1; transform: translateY(0); }
+    80% { opacity: 1; transform: translateY(0); }
+    86% { opacity: 0; transform: translateY(4px); }
+    100% { opacity: 0; transform: translateY(4px); }
+  }
+
+    .pop {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: popIn 12s cubic-bezier(0.2, 0.8, 0.2, 1) infinite both;
+    }
+    .card-body {
+      animation: fadeSlide 12s ease-out infinite both;
+    }
+  
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+      }
+    }
+  </style>
+  <rect x="0.5" y="0.5" width="629" height="247" rx="12" fill="#0D1117" fill-opacity="0" stroke="#2E1A1C" stroke-opacity="0.32" stroke-width="1"/>
+  
+    <g class="card-body" style="animation-delay:0.60s">
+      <rect x="30" y="25" width="18" height="18" rx="4" fill="#E1141A"/>
+      <rect x="35" y="30" width="8" height="8" rx="2" fill="#0D1117"/>
+      <text x="58" y="40" font-size="18" font-weight="700" fill="#FBF3EC">PhantomSwarm</text>
+      <line x1="30" y1="60" x2="600" y2="60" stroke="#2E1A1C" stroke-width="1"/>
+    </g>
+    <g class="card-body" style="animation-delay:0.60s">
+         <rect x="534" y="23" width="64" height="22" rx="5" fill="#191217" stroke="#E1141A" stroke-width="1"/>
+         <rect x="544" y="30.5" width="7" height="7" rx="1.8" fill="#FF5A5E"/>
+         <text x="556" y="38" font-size="11" font-weight="700" fill="#FF5A5E">LIVE</text>
+       </g>
+    <text class="card-body" x="30" y="92" font-size="13.5" fill="#A98F8B" style="animation-delay:0.72s">Autonomous bug bounty OSINT and surface intelligence</text><text class="card-body" x="30" y="114" font-size="13.5" fill="#A98F8B" style="animation-delay:0.78s">mission control with 16 async agents and FastAPI.</text>
+    <text class="card-body" x="30" y="172" font-size="11.5" font-weight="700" fill="#FF5A5E" style="animation-delay:0.80s">LIVE · phantom-swarm-one.vercel.app</text>
+    <g class="card-body" style="animation-delay:0.82s">
+      <rect x="30" y="202" width="12" height="12" rx="3" fill="#FF5A5E"/>
+      <text x="50" y="212.5" font-size="13" font-weight="700" fill="#FBF3EC">Python</text>
+    </g>
+    
+        <g class="card-body" style="animation-delay:0.85s">
+          <rect x="525.4" y="196" width="74.6" height="24" rx="5" fill="#191217" stroke="#2E1A1C" stroke-width="1"/>
+          <text x="562.6999999999999" y="212" text-anchor="middle" font-size="11.5" fill="#FBF3EC">MongoDB</text>
+        </g>
+      
+        <g class="card-body" style="animation-delay:0.91s">
+          <rect x="458.4" y="196" width="59" height="24" rx="5" fill="#191217" stroke="#2E1A1C" stroke-width="1"/>
+          <text x="487.9" y="212" text-anchor="middle" font-size="11.5" fill="#FBF3EC">OSINT</text>
+        </g>
+      
+        <g class="card-body" style="animation-delay:0.97s">
+          <rect x="375.79999999999995" y="196" width="74.6" height="24" rx="5" fill="#191217" stroke="#2E1A1C" stroke-width="1"/>
+          <text x="413.09999999999997" y="212" text-anchor="middle" font-size="11.5" fill="#FBF3EC">FastAPI</text>
+        </g>
+      
+  
+</svg>

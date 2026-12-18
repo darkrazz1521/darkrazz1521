@@ -40,23 +40,25 @@ export function wrapText(text, maxChars, maxLines = 3) {
   const lines = [];
   let current = '';
 
-  for (const word of words) {
+  for (let i = 0; i < words.length; i++) {
+    const word = words[i];
     const next = current ? `${current} ${word}` : word;
     if (next.length <= maxChars) {
       current = next;
     } else {
       if (current) lines.push(current);
+      if (lines.length === maxLines) {
+        const last = lines[maxLines - 1];
+        lines[maxLines - 1] =
+          last.length > maxChars - 3 ? `${last.slice(0, maxChars - 3)}...` : `${last}...`;
+        return lines;
+      }
       current = word;
-      if (lines.length === maxLines - 1) break;
     }
   }
 
-  const remainingStart = lines.join(' ').split(/\s+/).filter(Boolean).length;
-  if (lines.length < maxLines && current) {
+  if (current && lines.length < maxLines) {
     lines.push(current);
-  } else if (lines.length === maxLines && remainingStart < words.length) {
-    const last = lines[maxLines - 1];
-    lines[maxLines - 1] = last.length > maxChars - 3 ? `${last.slice(0, maxChars - 3)}...` : `${last}...`;
   }
 
   return lines.slice(0, maxLines);

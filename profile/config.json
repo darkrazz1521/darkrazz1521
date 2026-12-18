@@ -3,7 +3,40 @@
   "name": "Raj Kumar",
   "role": "AI/ML & Full-Stack Engineer building deep learning and NLP systems.",
   "location": "Punjab, India",
+  "website": "https://darkrazz1521.vercel.app",
   "avatar": "profile/avatar.png",
+  "portfolioLinks": [
+    {
+      "label": "Live 3D + Kali OS",
+      "sub": "darkrazz1521.vercel.app",
+      "url": "https://darkrazz1521.vercel.app",
+      "icon": "terminal"
+    },
+    {
+      "label": "Interactive Resume",
+      "sub": "/#resume",
+      "url": "https://darkrazz1521.vercel.app/#resume",
+      "icon": "resume"
+    },
+    {
+      "label": "Projects & Case Studies",
+      "sub": "/#projects",
+      "url": "https://darkrazz1521.vercel.app/#projects",
+      "icon": "layers"
+    },
+    {
+      "label": "Neural Skill Graph",
+      "sub": "/#graph",
+      "url": "https://darkrazz1521.vercel.app/#graph",
+      "icon": "graph"
+    },
+    {
+      "label": "PromptGuard AI Shield",
+      "sub": "/#promptguard",
+      "url": "https://darkrazz1521.vercel.app/#promptguard",
+      "icon": "shield"
+    }
+  ],
   "about": [
     {
       "message": "building local-first AI systems and full-stack ML apps",
@@ -44,16 +77,18 @@
     {
       "name": "MathVision",
       "url": "https://github.com/darkrazz1521/mathvision",
+      "liveUrl": "https://mathvision1521.netlify.app/",
       "description": "Dual-input 60 FPS scientific HMER Web IDE converting handwritten math to LaTeX with PyTorch and KaTeX.",
       "language": "Python",
       "tags": ["PyTorch", "FastAPI", "React"]
     },
     {
-      "name": "ReviewSense",
-      "url": "https://github.com/darkrazz1521/reviewsense-x",
-      "description": "NLP customer review intelligence platform with sentiment analysis, aspect detection, and grounded RAG Q&A.",
-      "language": "Python",
-      "tags": ["NLP", "RAG", "Streamlit"]
+      "name": "Portfolio (Kali OS + Three.js)",
+      "url": "https://github.com/darkrazz1521/portfolio",
+      "liveUrl": "https://darkrazz1521.vercel.app",
+      "description": "Interactive 3D & Kali OS portfolio with live GitHub explorer, PromptGuard AI shield, and skill graph.",
+      "language": "JavaScript",
+      "tags": ["Three.js", "Kali OS", "WebGL"]
     },
     {
       "name": "AI Network IDS",
@@ -68,9 +103,38 @@
       "description": "Distributed workflow and job orchestration platform with NestJS REST API, BullMQ workers, and PostgreSQL.",
       "language": "TypeScript",
       "tags": ["NestJS", "BullMQ", "PostgreSQL"]
+    },
+    {
+      "name": "Cadence",
+      "url": "https://github.com/darkrazz1521/Cadence",
+      "liveUrl": "https://cadence-lake-eight.vercel.app/",
+      "description": "Full-stack intentional time-blocking workspace with nested task breakdown, Focus Sanctuary, and 90-day analytics.",
+      "language": "JavaScript",
+      "tags": ["React", "Express", "MongoDB"]
+    },
+    {
+      "name": "PhantomSwarm",
+      "url": "https://github.com/darkrazz1521/PhantomSwarm",
+      "liveUrl": "https://phantom-swarm-one.vercel.app/",
+      "description": "Autonomous bug bounty OSINT and surface intelligence mission control with 16 async agents and FastAPI.",
+      "language": "Python",
+      "tags": ["FastAPI", "OSINT", "MongoDB"]
+    },
+    {
+      "name": "ReviewSense",
+      "url": "https://github.com/darkrazz1521/reviewsense-x",
+      "description": "NLP customer review intelligence platform with sentiment analysis, aspect detection, and grounded RAG Q&A.",
+      "language": "Python",
+      "tags": ["NLP", "RAG", "Streamlit"]
     }
   ],
   "links": [
+    {
+      "label": "Portfolio",
+      "handle": "darkrazz1521.vercel.app",
+      "url": "https://darkrazz1521.vercel.app",
+      "icon": "globe"
+    },
     {
       "label": "GitHub",
       "handle": "@darkrazz1521",

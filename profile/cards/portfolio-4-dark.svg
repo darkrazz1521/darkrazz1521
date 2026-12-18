@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="252" height="78" viewBox="0 0 252 78" role="img" aria-label="Neural Skill Graph — /#graph">
+  <title>Neural Skill Graph — /#graph</title>
+  <style>
+    
+    @font-face {
+      font-family: 'JetBrains Mono';
+      font-style: normal;
+      font-weight: 400;
+      src: url(data:font/woff2;base64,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) format('woff2');
+    }
+    @font-face {
+      font-family: 'JetBrains Mono';
+      font-style: normal;
+      font-weight: 700;
+      src: url(data:font/woff2;base64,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) format('woff2');
+    }
+    svg {
+      font-family: 'JetBrains Mono', monospace;
+    }
+    text {
+      font-family: 'JetBrains Mono', monospace;
+    }
+    
+    
+  @keyframes popIn {
+    0% { opacity: 0; transform: scale(0.35); }
+    4% { opacity: 1; transform: scale(1); }
+    80% { opacity: 1; transform: scale(1); }
+    86% { opacity: 0; transform: scale(0.35); }
+    100% { opacity: 0; transform: scale(0.35); }
+  }
+  @keyframes fadeSlide {
+    0% { opacity: 0; transform: translateY(8px); }
+    5% { opacity: 1; transform: translateY(0); }
+    80% { opacity: 1; transform: translateY(0); }
+    86% { opacity: 0; transform: translateY(4px); }
+    100% { opacity: 0; transform: translateY(4px); }
+  }
+
+    .pop {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: popIn 12s cubic-bezier(0.2, 0.8, 0.2, 1) infinite both;
+    }
+    .nav-tile {
+      animation: fadeSlide 12s ease-out infinite both;
+    }
+  
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+      }
+    }
+  </style>
+  <rect x="0.5" y="0.5" width="251" height="77" rx="12" fill="#0D1117" fill-opacity="0" stroke="#2E1A1C" stroke-opacity="0.32" stroke-width="1"/>
+  
+    <g class="nav-tile" style="animation-delay:0.33s">
+      <rect x="14" y="19" width="38" height="38" rx="8" fill="#141118" stroke="#2E1A1C" stroke-width="1"/>
+      <g transform="translate(21, 27) scale(1.0000)">
+    <circle cx="6" cy="12" r="2.2" fill="none" stroke="#FBF3EC" stroke-width="1.8"/>
+    <circle cx="17.5" cy="6.5" r="2.2" fill="none" stroke="#FBF3EC" stroke-width="1.8"/>
+    <circle cx="17.5" cy="17.5" r="2.2" fill="none" stroke="#FBF3EC" stroke-width="1.8"/>
+    <line x1="8" y1="11" x2="15.5" y2="7.5" stroke="#FBF3EC" stroke-width="1.7"/>
+    <line x1="8" y1="13" x2="15.5" y2="16.5" stroke="#FBF3EC" stroke-width="1.7"/>
+    <line x1="17.5" y1="8.7" x2="17.5" y2="15.3" stroke="#FBF3EC" stroke-width="1.5"/>
+  </g>
+      <text x="60" y="34" font-size="11.6" font-weight="700" fill="#FBF3EC">Neural Skill Graph</text>
+      <text x="60" y="52" font-size="10.2" fill="#FF5A5E">/#graph</text>
+    </g>
+    <rect class="pop" x="234" y="18" width="6" height="6" rx="1.6" fill="#9A1218" style="animation-delay:0.33s"/><rect class="pop" x="234" y="28" width="6" height="6" rx="1.6" fill="#E1141A" style="animation-delay:0.39s"/><rect class="pop" x="234" y="38" width="6" height="6" rx="1.6" fill="#FF5A5E" style="animation-delay:0.45s"/>
+  
+</svg>

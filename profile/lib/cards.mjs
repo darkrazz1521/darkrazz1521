@@ -26,7 +26,8 @@ const BASE_POP_KEYFRAMES = `
 export async function renderHeaderCard(config, palette, mode, avatarGrid) {
   const width = 1280;
   const height = 420;
-  const textSamples = [config.name, config.role, config.location, `@${config.username}`];
+  const websiteHost = (config.website || '').replace(/^https?:\/\//, '').replace(/\/$/, '');
+  const textSamples = [config.name, config.role, config.location, `@${config.username}`, websiteHost];
 
   // Left: 40x40 portrait grid in 360x360 box
   const gridOriginX = 18;
@@ -102,13 +103,22 @@ export async function renderHeaderCard(config, palette, mode, avatarGrid) {
 
   const metaY = roleY + roleLines.length * 28 + 26;
   const badgeX = rightX + 46 + config.location.length * 9;
+  const userBadgeW = config.username.length * 9 + 26;
+  const siteBadgeX = badgeX + userBadgeW + 14;
+  const siteBadgeW = websiteHost ? websiteHost.length * 8.4 + 34 : 0;
+  const siteBadgeSvg = websiteHost
+    ? `<rect x="${siteBadgeX}" y="${metaY - 16}" width="${siteBadgeW}" height="24" rx="5" fill="${palette.badgeBg}" stroke="${palette.squares[3]}" stroke-width="1"/>
+       <rect x="${siteBadgeX + 10}" y="${metaY - 8}" width="7" height="7" rx="1.8" fill="${palette.squares[4]}"/>
+       <text x="${siteBadgeX + 24}" y="${metaY}" font-size="13.5" font-weight="700" fill="${palette.highlight}">${escXml(websiteHost)}</text>`
+    : '';
   const locationSvg = `
     <g class="meta-text" style="animation-delay:1.05s">
       <rect x="${rightX}" y="${metaY - 14}" width="18" height="18" rx="4" fill="${palette.badgeBg}" stroke="${palette.border}" stroke-width="1"/>
       <rect x="${rightX + 5}" y="${metaY - 9}" width="8" height="8" rx="2" fill="${palette.squares[3]}"/>
       <text x="${rightX + 26}" y="${metaY}" font-size="14.5" fill="${palette.secondaryText}">${escXml(config.location)}</text>
-      <rect x="${badgeX}" y="${metaY - 16}" width="${config.username.length * 9 + 26}" height="24" rx="5" fill="${palette.badgeBg}" stroke="${palette.border}" stroke-width="1"/>
+      <rect x="${badgeX}" y="${metaY - 16}" width="${userBadgeW}" height="24" rx="5" fill="${palette.badgeBg}" stroke="${palette.border}" stroke-width="1"/>
       <text x="${badgeX + 13}" y="${metaY}" font-size="13.5" fill="${palette.secondaryText}">@${escXml(config.username)}</text>
+      ${siteBadgeSvg}
     </g>
   `;
 
@@ -786,29 +796,142 @@ export async function renderProjectsHeadingCard(config, palette) {
   });
 }
 
-export async function renderProjectCard(project, index, palette) {
-  const width = 630;
-  const height = 248;
-  const lines = wrapText(project.description, 52, 3);
-  const tags = (project.tags || []).slice(0, 4);
-  const textSamples = [project.name, project.language, ...lines, ...tags, '↗'];
+export async function renderPortfolioHeadingCard(config, palette) {
+  const width = 1280;
+  const height = 68;
+  const websiteHost = (config.website || 'https://darkrazz1521.vercel.app').replace(/^https?:\/\//, '').replace(/\/$/, '');
+  const titleText = 'Interactive 3D + Kali Linux OS Portfolio';
+  const badgeText = `LIVE · ${websiteHost}`;
+  const textSamples = [titleText, badgeText];
 
-  const cornerSquares = [1, 2, 3, 4]
-    .map((lvl, i) => {
-      const delay = (index * 0.15 + i * 0.08).toFixed(2);
-      return `<rect class="pop" x="${width - 96 + i * 16}" y="28" width="12" height="12" rx="2.5" fill="${palette.squares[lvl]}" style="animation-delay:${delay}s"/>`;
-    })
-    .join('');
-
-  const baseDelay = (index * 0.14).toFixed(2);
-  const descSvg = lines
+  const squares = [1, 2, 3, 4]
     .map(
-      (line, i) =>
-        `<text class="card-body" x="32" y="${98 + i * 24}" font-size="14" fill="${palette.secondaryText}" style="animation-delay:${(Number(baseDelay) + 0.12 + i * 0.06).toFixed(2)}s">${escXml(line)}</text>`
+      (lvl, idx) =>
+        `<rect class="pop" x="${18 + idx * 14}" y="28" width="11" height="11" rx="2.5" fill="${palette.squares[lvl]}" style="animation-delay:${(idx * 0.1).toFixed(2)}s"/>`
     )
     .join('');
 
-  let tagCursor = 598;
+  const badgeW = Math.round(badgeText.length * 7.8 + 30);
+  const badgeX = width - 18 - badgeW;
+
+  const body = `
+    ${squares}
+    <text class="meta" x="86" y="40" font-size="17" font-weight="700" fill="${palette.text}">${escXml(titleText)}</text>
+    <g class="meta" style="animation-delay:0.2s">
+      <rect x="${badgeX}" y="20" width="${badgeW}" height="28" rx="6" fill="${palette.badgeBg}" stroke="${palette.squares[3]}" stroke-width="1"/>
+      <rect x="${badgeX + 11}" y="30" width="8" height="8" rx="2" fill="${palette.squares[4]}"/>
+      <text x="${badgeX + 26}" y="39" font-size="12.5" font-weight="700" fill="${palette.highlight}">${escXml(badgeText)}</text>
+    </g>
+  `;
+
+  const css = `
+    ${BASE_POP_KEYFRAMES}
+    .pop {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: popIn ${CYCLE} cubic-bezier(0.2, 0.8, 0.2, 1) infinite both;
+    }
+    .meta {
+      animation: fadeSlide ${CYCLE} ease-out infinite both;
+    }
+  `;
+
+  return buildSvg({
+    width,
+    height,
+    palette,
+    css,
+    body,
+    textSamples,
+    title: `${titleText} — ${websiteHost}`,
+  });
+}
+
+export async function renderPortfolioLinkCard(item, index, palette) {
+  const width = 252;
+  const height = 78;
+  const textSamples = [item.label, item.sub || ''];
+  const delay = (index * 0.11).toFixed(2);
+  const iconHtml = renderIcon(item.icon || 'globe', 21, 27, 24, palette.text);
+  const titleSize = item.label.length > 20 ? 10.8 : 11.6;
+
+  const dots = [2, 3, 4]
+    .map(
+      (lvl, i) =>
+        `<rect class="pop" x="${width - 18}" y="${18 + i * 10}" width="6" height="6" rx="1.6" fill="${palette.squares[lvl]}" style="animation-delay:${(Number(delay) + i * 0.06).toFixed(2)}s"/>`
+    )
+    .join('');
+
+  const body = `
+    <g class="nav-tile" style="animation-delay:${delay}s">
+      <rect x="14" y="19" width="38" height="38" rx="8" fill="${palette.tileBg}" stroke="${palette.border}" stroke-width="1"/>
+      ${iconHtml}
+      <text x="60" y="34" font-size="${titleSize}" font-weight="700" fill="${palette.text}">${escXml(item.label)}</text>
+      <text x="60" y="52" font-size="10.2" fill="${palette.highlight}">${escXml(item.sub || '')}</text>
+    </g>
+    ${dots}
+  `;
+
+  const css = `
+    ${BASE_POP_KEYFRAMES}
+    .pop {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: popIn ${CYCLE} cubic-bezier(0.2, 0.8, 0.2, 1) infinite both;
+    }
+    .nav-tile {
+      animation: fadeSlide ${CYCLE} ease-out infinite both;
+    }
+  `;
+
+  return buildSvg({
+    width,
+    height,
+    palette,
+    css,
+    body,
+    textSamples,
+    title: `${item.label} — ${item.sub || ''}`,
+  });
+}
+
+export async function renderProjectCard(project, index, palette) {
+  const width = 630;
+  const height = 248;
+  const lines = wrapText(project.description, 54, 3);
+  const tags = (project.tags || []).slice(0, 4);
+  const liveHost = project.liveUrl
+    ? project.liveUrl.replace(/^https?:\/\//, '').replace(/\/$/, '')
+    : '';
+  const liveLine = liveHost ? `LIVE · ${liveHost}` : '';
+  const textSamples = [project.name, project.language, ...lines, ...tags, 'LIVE', liveLine];
+
+  const baseDelay = (index * 0.12).toFixed(2);
+  const rightBadge = project.liveUrl
+    ? `<g class="card-body" style="animation-delay:${baseDelay}s">
+         <rect x="${width - 96}" y="23" width="64" height="22" rx="5" fill="${palette.badgeBg}" stroke="${palette.squares[3]}" stroke-width="1"/>
+         <rect x="${width - 86}" y="30.5" width="7" height="7" rx="1.8" fill="${palette.squares[4]}"/>
+         <text x="${width - 74}" y="38" font-size="11" font-weight="700" fill="${palette.highlight}">LIVE</text>
+       </g>`
+    : [1, 2, 3, 4]
+        .map((lvl, i) => {
+          const delay = (index * 0.12 + i * 0.08).toFixed(2);
+          return `<rect class="pop" x="${width - 96 + i * 16}" y="28" width="12" height="12" rx="2.5" fill="${palette.squares[lvl]}" style="animation-delay:${delay}s"/>`;
+        })
+        .join('');
+
+  const descSvg = lines
+    .map(
+      (line, i) =>
+        `<text class="card-body" x="30" y="${92 + i * 22}" font-size="13.5" fill="${palette.secondaryText}" style="animation-delay:${(Number(baseDelay) + 0.12 + i * 0.06).toFixed(2)}s">${escXml(line)}</text>`
+    )
+    .join('');
+
+  const liveHintSvg = liveLine
+    ? `<text class="card-body" x="30" y="172" font-size="11.5" font-weight="700" fill="${palette.highlight}" style="animation-delay:${(Number(baseDelay) + 0.2).toFixed(2)}s">${escXml(liveLine)}</text>`
+    : '';
+
+  let tagCursor = 600;
   const tagsSvg = [...tags]
     .reverse()
     .map((tag, i) => {
@@ -826,18 +949,21 @@ export async function renderProjectCard(project, index, palette) {
     })
     .join('');
 
+  const titleSize = project.name.length > 22 ? 15.5 : 18;
+
   const body = `
     <g class="card-body" style="animation-delay:${baseDelay}s">
-      <rect x="32" y="26" width="18" height="18" rx="4" fill="${palette.squares[3]}"/>
-      <rect x="37" y="31" width="8" height="8" rx="2" fill="${palette.card}"/>
-      <text x="60" y="41" font-size="18" font-weight="700" fill="${palette.text}">${escXml(project.name)}</text>
-      <line x1="32" y1="62" x2="598" y2="62" stroke="${palette.border}" stroke-width="1"/>
+      <rect x="30" y="25" width="18" height="18" rx="4" fill="${palette.squares[3]}"/>
+      <rect x="35" y="30" width="8" height="8" rx="2" fill="${palette.card}"/>
+      <text x="58" y="40" font-size="${titleSize}" font-weight="700" fill="${palette.text}">${escXml(project.name)}</text>
+      <line x1="30" y1="60" x2="600" y2="60" stroke="${palette.border}" stroke-width="1"/>
     </g>
-    ${cornerSquares}
+    ${rightBadge}
     ${descSvg}
+    ${liveHintSvg}
     <g class="card-body" style="animation-delay:${(Number(baseDelay) + 0.22).toFixed(2)}s">
-      <rect x="32" y="202" width="12" height="12" rx="3" fill="${palette.squares[4]}"/>
-      <text x="52" y="212.5" font-size="13" font-weight="700" fill="${palette.text}">${escXml(project.language)}</text>
+      <rect x="30" y="202" width="12" height="12" rx="3" fill="${palette.squares[4]}"/>
+      <text x="50" y="212.5" font-size="13" font-weight="700" fill="${palette.text}">${escXml(project.language)}</text>
     </g>
     ${tagsSvg}
   `;
@@ -865,26 +991,76 @@ export async function renderProjectCard(project, index, palette) {
   });
 }
 
+export async function renderLiveDemoCard(project, index, palette) {
+  const width = 304;
+  const height = 80;
+  const host = (project.liveUrl || project.url).replace(/^https?:\/\//, '').replace(/\/$/, '');
+  const shortName = project.name.split(' (')[0];
+  const label = `${shortName} · LIVE`;
+  const textSamples = [label, host];
+  const delay = (index * 0.12).toFixed(2);
+  const hostSize = host.length > 26 ? 10.2 : 11;
+
+  const dots = [1, 2, 3, 4]
+    .map(
+      (lvl, i) =>
+        `<rect class="pop" x="${18 + i * 11}" y="20" width="8" height="8" rx="2" fill="${palette.squares[lvl]}" style="animation-delay:${(Number(delay) + i * 0.06).toFixed(2)}s"/>`
+    )
+    .join('');
+
+  const body = `
+    ${dots}
+    <g class="live-tile" style="animation-delay:${delay}s">
+      <text x="68" y="29" font-size="13" font-weight="700" fill="${palette.text}">${escXml(label)}</text>
+      <text x="18" y="56" font-size="${hostSize}" fill="${palette.highlight}">${escXml(host)}</text>
+    </g>
+  `;
+
+  const css = `
+    ${BASE_POP_KEYFRAMES}
+    .pop {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: popIn ${CYCLE} cubic-bezier(0.2, 0.8, 0.2, 1) infinite both;
+    }
+    .live-tile {
+      animation: fadeSlide ${CYCLE} ease-out infinite both;
+    }
+  `;
+
+  return buildSvg({
+    width,
+    height,
+    palette,
+    css,
+    body,
+    textSamples,
+    title: `${shortName} Live Deployment — ${host}`,
+  });
+}
+
 export async function renderLinkCard(link, index, palette) {
-  const width = 300;
-  const height = 96;
-  const textSamples = [link.label, link.handle || ''];
-  const delay = (index * 0.14).toFixed(2);
-  const iconHtml = renderIcon(link.icon || link.label, 31, 31, 34, palette.text);
+  const width = 252;
+  const height = 88;
+  const handle = link.handle || '';
+  const textSamples = [link.label, handle];
+  const delay = (index * 0.12).toFixed(2);
+  const iconHtml = renderIcon(link.icon || link.label, 23, 28, 28, palette.text);
+  const handleSize = handle.length > 20 ? 10.2 : 11.2;
 
   const cornerDots = [2, 3, 4]
     .map(
       (lvl, i) =>
-        `<rect class="pop" x="${width - 26}" y="${20 + i * 11}" width="8" height="8" rx="2" fill="${palette.squares[lvl]}" style="animation-delay:${(Number(delay) + i * 0.08).toFixed(2)}s"/>`
+        `<rect class="pop" x="${width - 20}" y="${18 + i * 11}" width="7" height="7" rx="1.8" fill="${palette.squares[lvl]}" style="animation-delay:${(Number(delay) + i * 0.08).toFixed(2)}s"/>`
     )
     .join('');
 
   const body = `
     <g class="link-tile" style="animation-delay:${delay}s">
-      <rect x="20" y="20" width="56" height="56" rx="10" fill="${palette.tileBg}" stroke="${palette.border}" stroke-width="1"/>
+      <rect x="14" y="19" width="46" height="46" rx="9" fill="${palette.tileBg}" stroke="${palette.border}" stroke-width="1"/>
       ${iconHtml}
-      <text x="90" y="44" font-size="16" font-weight="700" fill="${palette.text}">${escXml(link.label)}</text>
-      <text x="90" y="65" font-size="11.5" fill="${palette.secondaryText}">${escXml(link.handle || '')}</text>
+      <text x="70" y="39" font-size="14.5" font-weight="700" fill="${palette.text}">${escXml(link.label)}</text>
+      <text x="70" y="59" font-size="${handleSize}" fill="${palette.secondaryText}">${escXml(handle)}</text>
     </g>
     ${cornerDots}
   `;
@@ -908,7 +1084,7 @@ export async function renderLinkCard(link, index, palette) {
     css,
     body,
     textSamples,
-    title: `${link.label}: ${link.handle || link.url}`,
+    title: `${link.label}: ${handle}`,
   });
 }
 
